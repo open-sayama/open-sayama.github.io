@@ -216,3 +216,76 @@ footer.site .links a { display: inline-flex; align-items: center; min-height: 44
 a.hb-row { display: block; text-decoration: none; color: inherit; }
 .bx { background: #b8bcc2; }
 .cutline { border-top: 2px dashed var(--text-2); margin: 4px 0 10px; padding-top: 4px; font-size: 14px; color: var(--text-2); }
+
+/* ===== 全体設計 v2.1：下のタブ・ページの型・図のブロック ===== */
+nav.main a .ic { font-size: 18px; margin-right: 6px; }
+@media (min-width: 760px) { nav.main { grid-template-columns: repeat(5, auto); } }
+@media (max-width: 759px) {
+  body { padding-bottom: 68px; }
+  nav.main { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+    padding: 0 0 env(safe-area-inset-bottom); background: var(--surface); border-top: 1px solid var(--line); overflow: visible; }
+  nav.main a { flex-direction: column; min-height: 58px; padding: 4px 0 2px; font-size: 12px; border-radius: 0; line-height: 1.25; }
+  nav.main a .ic { font-size: 21px; margin: 0; line-height: 1.2; }
+  nav.main a[aria-current] { background: transparent; color: var(--brand); font-weight: 800; box-shadow: inset 0 3px 0 var(--brand); }
+  .brandrow { padding: 6px 12px; } .brand svg { width: 34px; height: 34px; } .brand .t1 { font-size: 17px; }
+}
+.crumbs { font-size: 14px; color: var(--text-2); margin: 2px 0 0; }
+.crumbs a { color: var(--text-2); }
+h1.q { font-size: 24px; margin: 6px 0 2px; line-height: 1.4; }
+p.a { margin: 0 0 12px; color: var(--text-2); }
+.stats.s2, .stats.s3 { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+.stats.s2 { --n: 2; } .stats.s3 { --n: 3; }
+@media (max-width: 759px) { .stats.s3 .stat .v { font-size: 21px; } .stats.s3 .stat { padding: 8px 9px; } .stats.s3 .stat .k, .stats.s3 .stat .d { font-size: 13px; } }
+.blk > h2, .blk > h3 { font-size: 18px; margin: 0 0 8px; }
+.blk > h2::before { display: none; }
+.blk .src { border-top: 1px dotted var(--line); padding-top: 6px; margin-top: 8px; }
+h2.role-h { margin-top: 34px; flex-wrap: wrap; }
+h2.role-h::before { display: none; }
+h2.role-h .no, .role .no { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; border-radius: 50%;
+  background: var(--brand); color: var(--brand-ink); font-weight: 800; font-size: 18px; }
+h2.role-h small { flex-basis: 100%; font-size: 14px; font-weight: 400; color: var(--text-2); padding-left: 42px; margin-top: -6px; }
+.roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 10px 0 14px; }
+@media (min-width: 760px) { .roles { grid-template-columns: repeat(4, 1fr); } .roles.two { grid-template-columns: repeat(2, 1fr); } }
+.role { display: grid; gap: 2px; align-content: start; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-decoration: none; color: var(--text); }
+a.role:hover { border-color: var(--brand); }
+.role .no { margin-bottom: 4px; }
+.role .rn { font-weight: 800; font-size: 18px; }
+.role .rd { font-size: 14px; color: var(--text-2); line-height: 1.5; }
+.role .rv { font-weight: 700; font-size: 15px; margin-top: 4px; color: var(--brand); }
+.namegrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+@media (min-width: 760px) { .namegrid { grid-template-columns: repeat(6, 1fr); } }
+.nb { display: flex; flex-direction: column; justify-content: center; min-height: 52px; padding: 4px 6px; border-radius: 10px; background: var(--brand-2);
+  text-decoration: none; color: var(--text); font-weight: 700; font-size: 15px; line-height: 1.3; text-align: center; }
+.nb small { font-weight: 400; font-size: 12px; color: var(--text-2); }
+.kgroup h3 { font-size: 16px; margin: 12px 0 6px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.tabs button { font: inherit; font-size: 15px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--ctl); background: var(--surface); color: var(--text); cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); font-weight: 700; }
+[role=tabpanel]:focus { outline: none; }
+.next { margin-top: 26px; } .next h2 { font-size: 17px; }
+.face h1 { margin: 0; }
+.face .stats { margin: 10px 0 0; }
+.chips.jump { margin: 10px 0 0; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 6px 0; }
+.chips.jump .chip { min-height: 38px; padding: 0 11px; font-size: 14px; }
+@media (max-width: 759px) { .chips.jump { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .chips.jump .chip { flex: none; } }
+.issue { border-left: 5px solid var(--brand); padding-left: 10px; margin: 8px 0; }
+.issue h3 { margin: 0 0 4px; font-size: 16px; }
+.blk p.q { margin: 0; padding-left: 10px; border-left: 3px solid var(--line); }
+ol.steps { list-style: none; padding: 0; margin: 4px 0; counter-reset: st; display: grid; gap: 22px; }
+ol.steps li { position: relative; display: grid; background: var(--surface-2); border-radius: 12px; padding: 10px 12px 10px 52px; counter-increment: st; }
+ol.steps li::before { content: counter(st); position: absolute; left: 12px; top: 12px; width: 30px; height: 30px; border-radius: 50%; background: var(--brand); color: var(--brand-ink);
+  display: flex; align-items: center; justify-content: center; font-weight: 800; }
+ol.steps li + li::after { content: "▼"; position: absolute; top: -21px; left: 50%; transform: translateX(-50%); color: var(--text-2); font-size: 14px; }
+ol.steps li span { font-size: 15px; color: var(--text-2); }
+/* 議員×テーマの点の図 */
+.mx { display: grid; gap: 0; margin: 4px 0; }
+.mx-r { display: grid; grid-template-columns: 88px repeat(6, minmax(0, 1fr)); align-items: center; min-height: 34px; border-bottom: 1px solid var(--grid); }
+.mx-r > a { font-size: 14px; color: var(--text); text-decoration: none; line-height: 1.25; }
+.mx-r > span { display: flex; align-items: center; justify-content: center; height: 34px; }
+.mx-r i { display: block; border-radius: 50%; background: var(--s1); }
+.mx-r i.z { width: 4px; height: 4px; background: var(--ctl); opacity: .5; }
+.mx-h { min-height: 28px; position: sticky; top: 0; background: var(--surface); }
+.mx-h span { font-size: 13px; color: var(--text-2); height: auto; text-align: center; line-height: 1.2; }
+@media (min-width: 760px) { .mx { max-width: 640px; } .mx-r { grid-template-columns: 120px repeat(6, 1fr); } }
+.role .no { justify-self: start; width: 34px; }
+.panel > svg.chart { max-width: 460px; }
