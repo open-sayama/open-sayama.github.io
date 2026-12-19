@@ -151,3 +151,36 @@ footer.site .links a { display: inline-flex; align-items: center; min-height: 44
 
 /* 1段の広いパネルでグラフが大きくなりすぎないように */
 .panel > svg.chart { max-width: 640px; display: block; }
+
+/* 横棒は HTML で描く（スマホでも文字が本文と同じ大きさのまま） */
+.hb { margin: 6px 0 2px; }
+.hb-row { margin: 0 0 10px; }
+.hb-head { display: flex; justify-content: space-between; gap: 10px; font-size: 15px; line-height: 1.45; }
+.hb-lab { color: var(--text); min-width: 0; overflow-wrap: anywhere; }
+.hb-val { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hb-track { display: flex; gap: 2px; height: 12px; margin-top: 3px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+.hb-track.stack { background: transparent; }
+.hb-track span { display: block; height: 100%; border-radius: 4px; flex: none; }
+.b1 { background: var(--s1); } .b2 { background: var(--s2); } .b3 { background: var(--s3); }
+.legend i.k1 { background: var(--s1); } .legend i.k2 { background: var(--s2); } .legend i.k3 { background: var(--s3); }
+.chart text { font-size: 14px; } .chart text.val { font-size: 14px; font-weight: 700; }
+
+/* スマホ：お知らせとメニューを短く */
+.notice.top { font-size: 13px; padding: 4px 12px; }
+@media (max-width: 759px) {
+  nav.main { display: flex; overflow-x: auto; gap: 4px; padding: 0 8px 8px; scrollbar-width: none; }
+  nav.main a { flex: none; padding: 0 14px; min-height: 40px; }
+  .stat .v { font-size: 24px; }
+  .stat { padding: 10px 12px; }
+  .funds-svg { display: none; }
+}
+@media (min-width: 760px) { .funds-list { display: none; } }
+/* お金のつながり（スマホ用の一覧）：線の見本で受取・支払・太さを表す */
+.funds-list .fcard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin: 0 0 10px; }
+.funds-list .fcard h4 { margin: 0 0 6px; font-size: 16px; }
+.funds-list .fcard h4 small { font-weight: 400; color: var(--text-2); font-size: 14px; }
+.funds-list .frow { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; overflow-wrap: anywhere; gap: 8px; align-items: center; font-size: 15px; padding: 3px 0; border-top: 1px solid var(--line); }
+.funds-list .frow:first-of-type { border-top: 0; }
+.funds-list .frow b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.funds-list .frow .w { color: var(--text-2); font-size: 13px; }
+.facts dd .src { display: block; margin-top: 2px; }
