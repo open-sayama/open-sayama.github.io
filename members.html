@@ -5,50 +5,86 @@
 <title>議員 | オープン狭山市政</title><link rel="stylesheet" href="style.css">
 <link rel="icon" href="logo.svg" type="image/svg+xml"></head>
 <body>
-<div class="notice mock"><b>【試作】画面を確かめるための見本です。名前・会派・数字・市の計画の文章はすべて架空で、実在の記録ではありません。</b></div>
+<div class="notice mock"><b>【試作】画面を確かめるための見本です。「議員」「関係図」のページの議員名簿（名前・会派・政党・委員会・役職）だけは市の名簿から取った実際の情報です。それ以外の名前・数字・賛否・市の計画の文章は架空で、実在の記録ではありません。</b></div>
 <header class="site"><div class="brandrow"><a class="brand" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true">
 <circle cx="24" cy="24" r="19" fill="none" stroke="var(--brand)" stroke-width="6"/>
 <path d="M15 31 C15 20, 24 14, 34 14 C34 25, 27 32, 17 32 Z" fill="var(--brand)"/>
 <path d="M17 31 C22 26, 26 22, 31 17" stroke="var(--surface)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span><span class="t1">オープン狭山市政</span><span class="t2">OPEN SAYAMA</span></span></a></div>
 <nav class="main" aria-label="メニュー"><a href="index.html">市のいま</a><a href="themes.html">テーマ</a><a href="members.html" aria-current=page>議員</a><a href="bills.html">議案と賛否</a><a href="seimu.html">お金</a><a href="graph.html">関係図</a><a href="about.html">このサイト</a></nav></header>
-<main><section class="hero"><h1>議員</h1><p>22人の議員の、訴えていること・実績・賛否・出欠を、元の記録へのリンク付きで見られます。狭山市の市議選は市全体で1つの選挙区で、地区ごとの担当の議員はいません。【要確認】</p></section>
-<div class="filters"><span class="fg"><label for="f-kaiha">会派</label><select id="f-kaiha"><option>すべて</option><option>会派A</option><option>会派B</option><option>会派C</option><option>会派D</option><option>会派に入っていない議員</option></select></span>
-<span class="fg"><label for="f-theme">よく質問するテーマ</label><select id="f-theme"><option>すべて</option><option>子育て・教育</option><option>福祉・介護</option><option>防災</option><option>道路・交通</option><option>まちづくり</option><option>財政</option><option>環境・ごみ</option><option>医療・健康</option><option>図書館・文化</option><option>基地</option></select></span></div>
-<div class="cards"><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">一</span>
-<div><div class="meta">議席 1</div><div class="nm">見本 一郎</div><div class="meta">みほん いちろう</div></div></div>
-<div class="kv"><span class="k">会派</span>会派A</div><div class="kv"><span class="k">政党</span>政党X</div>
-<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">当選</span>4 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">財政</span><span class="tag">まちづくり</span><span class="tag">道路・交通</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">花</span>
-<div><div class="meta">議席 2</div><div class="nm">見本 花子</div><div class="meta">みほん はなこ</div></div></div>
-<div class="kv"><span class="k">会派</span>会派D</div><div class="kv"><span class="k">政党</span>なし（無所属）</div>
-<div class="kv"><span class="k">委員会</span>文教厚生委員会</div><div class="kv"><span class="k">当選</span>1 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">子育て・教育</span><span class="tag">福祉・介護</span><span class="tag">図書館・文化</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">次</span>
-<div><div class="meta">議席 3</div><div class="nm">見本 次郎</div><div class="meta">みほん じろう</div></div></div>
-<div class="kv"><span class="k">会派</span>会派D</div><div class="kv"><span class="k">政党</span>なし（無所属）</div>
-<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">当選</span>2 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">環境・ごみ</span><span class="tag">防災</span><span class="tag">財政</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">三</span>
-<div><div class="meta">議席 4</div><div class="nm">見本 三郎</div><div class="meta">みほん さぶろう</div></div></div>
-<div class="kv"><span class="k">会派</span>会派B</div><div class="kv"><span class="k">政党</span>政党Y</div>
-<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">当選</span>4 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">福祉・介護</span><span class="tag">医療・健康</span><span class="tag">防災</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">春</span>
-<div><div class="meta">議席 5</div><div class="nm">見本 春子</div><div class="meta">みほん はるこ</div></div></div>
-<div class="kv"><span class="k">会派</span>会派B</div><div class="kv"><span class="k">政党</span>政党Y</div>
-<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">当選</span>1 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">子育て・教育</span><span class="tag">医療・健康</span><span class="tag">福祉・介護</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">夏</span>
-<div><div class="meta">議席 8</div><div class="nm">見本 夏子</div><div class="meta">みほん なつこ</div></div></div>
-<div class="kv"><span class="k">会派</span>会派C</div><div class="kv"><span class="k">政党</span>政党Z</div>
-<div class="kv"><span class="k">委員会</span>建設環境委員会</div><div class="kv"><span class="k">当選</span>5 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">子育て・教育</span><span class="tag">基地</span><span class="tag">福祉・介護</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">秋</span>
-<div><div class="meta">議席 17</div><div class="nm">見本 秋男</div><div class="meta">みほん あきお</div></div></div>
-<div class="kv"><span class="k">会派</span>会派A</div><div class="kv"><span class="k">政党</span>政党X</div>
-<div class="kv"><span class="k">委員会</span>建設環境委員会</div><div class="kv"><span class="k">役職</span>議会運営委員長</div><div class="kv"><span class="k">当選</span>3 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">防災</span><span class="tag">子育て・教育</span><span class="tag">道路・交通</span></div></a><a class="card" href="member.html"><div class="who"><span class="avatar" aria-hidden="true">冬</span>
-<div><div class="meta">議席 22</div><div class="nm">見本 冬彦</div><div class="meta">みほん ふゆひこ</div></div></div>
-<div class="kv"><span class="k">会派</span>会派A</div><div class="kv"><span class="k">政党</span>なし（無所属）</div>
-<div class="kv"><span class="k">委員会</span>文教厚生委員会</div><div class="kv"><span class="k">役職</span>議長（2026年6月〜）</div><div class="kv"><span class="k">当選</span>7 回</div>
-<div class="kv"><span class="k">よく質問するテーマ</span></div><div><span class="tag">まちづくり</span><span class="tag">財政</span><span class="tag">道路・交通</span></div></a></div>
-<p class="note">見本では8人だけ示しています。「よく質問するテーマ」は今の任期の一般質問で多いテーマの上位3つです。</p>
-<p class="src">出典：<a href="#">狭山市議会 議員名簿</a>（2026年6月5日現在）（2026-12-21 取得）</p></main>
+<main><section class="hero"><h1>議員</h1><p>今の任期（2023年5月〜2027年4月）の22人です。会派・政党・委員会は市の議員名簿のとおりに載せています。狭山市の市議選は市全体で1つの選挙区で、地区ごとの担当の議員はいません。【要確認】</p></section>
+<div class="notice"><b>ここは市の名簿から取った実際の情報です。</b>議員ごとの記録（一般質問・賛否・出欠・発言）は、元の資料と照らし合わせてから載せるため、まだ載せていません。議員のページの画面は<a href="member.html">見本（架空の議員）</a>で確かめられます。</div>
+<div class="filters"><span class="fg"><label for="f-kaiha">会派</label><select id="f-kaiha"><option value="">すべて</option><option>健政会</option><option>公明党</option><option>日本共産党</option><option>創造</option><option>新政みらい</option><option>光と風</option><option>会派に入っていない議員</option></select></span></div>
+<div class="cards" id="cards"><div class="card" data-kaiha="健政会"><div class="who"><span class="avatar" aria-hidden="true">福</span>
+<div><div class="meta">議席 1</div><div class="nm">福田 正</div><div class="meta">ふくだ ただし</div></div></div>
+<div class="kv"><span class="k">会派</span>健政会</div><div class="kv"><span class="k">政党</span>自由民主党</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div><div class="kv"><span class="k">役職</span>副議長</div></div><div class="card" data-kaiha="光と風"><div class="who"><span class="avatar" aria-hidden="true">丸</span>
+<div><div class="meta">議席 2</div><div class="nm">丸橋 ユキ</div><div class="meta">まるばし ゆき</div></div></div>
+<div class="kv"><span class="k">会派</span>光と風</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div></div><div class="card" data-kaiha="光と風"><div class="who"><span class="avatar" aria-hidden="true">田</span>
+<div><div class="meta">議席 3</div><div class="nm">田中 寿夫</div><div class="meta">たなか としお</div></div></div>
+<div class="kv"><span class="k">会派</span>光と風</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div></div><div class="card" data-kaiha="公明党"><div class="who"><span class="avatar" aria-hidden="true">関</span>
+<div><div class="meta">議席 4</div><div class="nm">関根 弘樹</div><div class="meta">せきね ひろき</div></div></div>
+<div class="kv"><span class="k">会派</span>公明党</div><div class="kv"><span class="k">政党</span>公明党</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">役職</span>総務経済委員会 副委員長</div></div><div class="card" data-kaiha="公明党"><div class="who"><span class="avatar" aria-hidden="true">船</span>
+<div><div class="meta">議席 5</div><div class="nm">船川 秀子</div><div class="meta">ふなかわ ひでこ</div></div></div>
+<div class="kv"><span class="k">会派</span>公明党</div><div class="kv"><span class="k">政党</span>公明党</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div></div><div class="card" data-kaiha="公明党"><div class="who"><span class="avatar" aria-hidden="true">広</span>
+<div><div class="meta">議席 6</div><div class="nm">広山 清志</div><div class="meta">ひろやま きよし</div></div></div>
+<div class="kv"><span class="k">会派</span>公明党</div><div class="kv"><span class="k">政党</span>公明党</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div><div class="kv"><span class="k">役職</span>文教厚生委員長</div><div class="kv"><span class="k">役職</span>議会運営委員会 副委員長</div></div><div class="card" data-kaiha="日本共産党"><div class="who"><span class="avatar" aria-hidden="true">橋</span>
+<div><div class="meta">議席 7</div><div class="nm">橋本 亜矢</div><div class="meta">はしもと あや</div></div></div>
+<div class="kv"><span class="k">会派</span>日本共産党</div><div class="kv"><span class="k">政党</span>日本共産党</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div><div class="kv"><span class="k">役職</span>建設環境委員会 副委員長</div></div><div class="card" data-kaiha="日本共産党"><div class="who"><span class="avatar" aria-hidden="true">大</span>
+<div><div class="meta">議席 8</div><div class="nm">大沢 えみ子</div><div class="meta">おおさわ えみこ</div></div></div>
+<div class="kv"><span class="k">会派</span>日本共産党</div><div class="kv"><span class="k">政党</span>日本共産党</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div></div><div class="card" data-kaiha="日本共産党"><div class="who"><span class="avatar" aria-hidden="true">衣</span>
+<div><div class="meta">議席 9</div><div class="nm">衣川 千代子</div><div class="meta">きぬがわ ちよこ</div></div></div>
+<div class="kv"><span class="k">会派</span>日本共産党</div><div class="kv"><span class="k">政党</span>日本共産党</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div></div><div class="card" data-kaiha="健政会"><div class="who"><span class="avatar" aria-hidden="true">酒</span>
+<div><div class="meta">議席 10</div><div class="nm">酒井 英男</div><div class="meta">さかい ひでお</div></div></div>
+<div class="kv"><span class="k">会派</span>健政会</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div><div class="kv"><span class="k">役職</span>建設環境委員長</div></div><div class="card" data-kaiha="健政会"><div class="who"><span class="avatar" aria-hidden="true">豊</span>
+<div><div class="meta">議席 11</div><div class="nm">豊泉 正人</div><div class="meta">とよいずみ まさと</div></div></div>
+<div class="kv"><span class="k">会派</span>健政会</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">役職</span>総務経済委員長</div></div><div class="card" data-kaiha="創造"><div class="who"><span class="avatar" aria-hidden="true">菅</span>
+<div><div class="meta">議席 12</div><div class="nm">菅野 淳</div><div class="meta">かんの じゅん</div></div></div>
+<div class="kv"><span class="k">会派</span>創造</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div><div class="kv"><span class="k">役職</span>文教厚生委員会 副委員長</div><div class="kv"><span class="k">役職</span>基地対策特別委員会 副委員長</div></div><div class="card" data-kaiha="新政みらい"><div class="who"><span class="avatar" aria-hidden="true">土</span>
+<div><div class="meta">議席 13</div><div class="nm">土方 隆司</div><div class="meta">ひじかた りゅうじ</div></div></div>
+<div class="kv"><span class="k">会派</span>新政みらい</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div></div><div class="card" data-kaiha="新政みらい"><div class="who"><span class="avatar" aria-hidden="true">内</span>
+<div><div class="meta">議席 14</div><div class="nm">内藤 光雄</div><div class="meta">ないとう みつお</div></div></div>
+<div class="kv"><span class="k">会派</span>新政みらい</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div><div class="kv"><span class="k">役職</span>基地対策特別委員長</div></div><div class="card" data-kaiha="会派に入っていない議員"><div class="who"><span class="avatar" aria-hidden="true">三</span>
+<div><div class="meta">議席 15</div><div class="nm">三浦 和也</div><div class="meta">みうら かずや</div></div></div>
+<div class="kv"><span class="k">会派</span>会派に入っていない議員</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div></div><div class="card" data-kaiha="会派に入っていない議員"><div class="who"><span class="avatar" aria-hidden="true">千</span>
+<div><div class="meta">議席 16</div><div class="nm">千葉 良秋</div><div class="meta">ちば よしあき</div></div></div>
+<div class="kv"><span class="k">会派</span>会派に入っていない議員</div><div class="kv"><span class="k">政党</span>自由民主党</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div></div><div class="card" data-kaiha="健政会"><div class="who"><span class="avatar" aria-hidden="true">笹</span>
+<div><div class="meta">議席 17</div><div class="nm">笹本 英輔</div><div class="meta">ささもと えいすけ</div></div></div>
+<div class="kv"><span class="k">会派</span>健政会</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">役職</span>議会運営委員長</div></div><div class="card" data-kaiha="健政会"><div class="who"><span class="avatar" aria-hidden="true">太</span>
+<div><div class="meta">議席 18</div><div class="nm">太田 博希</div><div class="meta">おおた ひろき</div></div></div>
+<div class="kv"><span class="k">会派</span>健政会</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>文教厚生委員会</div></div><div class="card" data-kaiha="健政会"><div class="who"><span class="avatar" aria-hidden="true">町</span>
+<div><div class="meta">議席 19</div><div class="nm">町田 昌弘</div><div class="meta">まちだ まさひろ</div></div></div>
+<div class="kv"><span class="k">会派</span>健政会</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div></div><div class="card" data-kaiha="公明党"><div class="who"><span class="avatar" aria-hidden="true">加</span>
+<div><div class="meta">議席 20</div><div class="nm">加賀谷 勉</div><div class="meta">かがや つとむ</div></div></div>
+<div class="kv"><span class="k">会派</span>公明党</div><div class="kv"><span class="k">政党</span>公明党</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div></div><div class="card" data-kaiha="創造"><div class="who"><span class="avatar" aria-hidden="true">大</span>
+<div><div class="meta">議席 21</div><div class="nm">大島 政教</div><div class="meta">おおしま まさのり</div></div></div>
+<div class="kv"><span class="k">会派</span>創造</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>建設環境委員会</div></div><div class="card" data-kaiha="創造"><div class="who"><span class="avatar" aria-hidden="true">金</span>
+<div><div class="meta">議席 22</div><div class="nm">金子 広和</div><div class="meta">かねこ ひろかず</div></div></div>
+<div class="kv"><span class="k">会派</span>創造</div><div class="kv"><span class="k">政党</span>無所属</div>
+<div class="kv"><span class="k">委員会</span>総務経済委員会</div><div class="kv"><span class="k">役職</span>議長</div></div></div>
+<script>document.getElementById("f-kaiha").addEventListener("change",e=>{const v=e.target.options[e.target.selectedIndex].text;
+document.querySelectorAll("#cards .card").forEach(c=>{c.hidden=e.target.selectedIndex>0&&c.dataset.kaiha!==v})})</script>
+<p class="note">議員の住所・電話番号・メールアドレスはこのサイトには載せていません。連絡は<a href="https://www.city.sayama.saitama.jp/gikai/meibo/index.html">市の議員名簿</a>をご覧ください。会派名簿は市のページの更新日（2025年6月6日）の時点のもので、議員名簿（2026年6月5日現在）の会派の欄と同じであることを確かめています。</p>
+<p class="src">出典：<a href="https://www.city.sayama.saitama.jp/gikai/meibo/index.html">狭山市議会 議員名簿</a>（2026年6月5日現在）・<a href="https://www.city.sayama.saitama.jp/gikai/meibo/iinkaimeibo.html">委員会名簿</a>（2026年6月5日現在）・<a href="https://www.city.sayama.saitama.jp/gikai/meibo/kaihameibo.html">会派名簿</a>（2025年6月6日現在）（2026-12-19 取得）</p></main>
 <footer class="site"><div class="in">
 <p>狭山市の市政と、公人である市議会議員の公的な活動を、狭山市・埼玉県が公開している記録から整理しています。点数や順位は付けていません。今の議員（任期 2023年5月〜2027年4月）の記録で、立候補者の一覧ではありません。</p>
 <p class="links"><a href="about.html">このサイトについて</a><a href="about.html#words">ことばの説明</a><a href="about.html#fix">訂正の方針</a><a href="corrections.html">訂正履歴</a><a href="about.html#contact">問い合わせ（外部フォーム）</a></p>
