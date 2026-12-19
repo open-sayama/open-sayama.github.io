@@ -2,25 +2,23 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>議案と賛否 | オープン狭山市政</title><link rel="stylesheet" href="style.css"></head>
+<title>議案と賛否 | オープン狭山市政</title><link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg" type="image/svg+xml"></head>
 <body>
-<div class="notice mock"><b>【試作】画面を確かめるための見本です。名前・会派・数字はすべて架空で、実在の議員の記録ではありません。</b></div>
-<div class="notice">今の狭山市議会議員（任期 2023年5月〜2027年4月）の記録です。立候補者の一覧ではありません。</div>
-<header class="site"><a class="name" href="index.html">オープン狭山市政</a><nav aria-label="メニュー"><a href="index.html">議員</a><a href="bills.html" aria-current=page>議案と賛否</a><a href="questions.html">一般質問</a><a href="seimu.html">政務活動費</a><a href="graph.html">関係図</a><a href="about.html">このサイトについて</a></nav></header>
-<main><h1>議案と賛否</h1>
-<p class="lead">定例会ごとの議案と結果です。賛否が分かれた議案は、議員ごとの賛否を見られます。
-「原案可決」は出された案のとおり決まったこと、「認定」は決算を認めたことです。<a href="about.html#words">ことばの説明</a></p>
-<div class="filters"><span class="fg"><label for="f-kai">定例会</label><select id="f-kai"><option>2026年9月</option><option>2026年6月</option><option>2026年3月</option></select></span>
-<label class="check"><input type="checkbox" checked> 賛否が分かれた議案だけ</label></div>
-<div class="tbl-wrap"><table class="stack"><tr class="head"><th>議案</th><th>結果</th><th>賛否</th><th>出典</th></tr>
-<tr><td class="wrap" data-label="議案"><a href="bill.html">議案第52号 職員の分限に関する手続及び効果に関する条例の一部改正</a><br><span class="note">要約：職員を休職・降任などにするときの手続きの決まりを変える</span></td><td data-label="結果">原案可決</td><td data-label="賛否">賛成 16・反対 5・議長 1</td><td data-label="出典"><a href="#">議会だより No.231</a></td></tr>
-<tr><td class="wrap" data-label="議案"><a href="bill.html">議案第53号 一般職の職員の給与に関する条例の一部改正</a></td><td data-label="結果">原案可決</td><td data-label="賛否">賛成 16・反対 5・議長 1</td><td data-label="出典"><a href="#">議会だより No.231</a></td></tr>
-<tr><td class="wrap" data-label="議案"><a href="bill.html">議案第66号 令和7年度一般会計決算の認定</a></td><td data-label="結果">認定</td><td data-label="賛否">賛成 15・反対 5・記録なし 1・議長 1</td><td data-label="出典"><a href="#">議会だより No.231</a></td></tr>
-</table></div>
-<p class="note">ほかに、出席議員の全員が賛成した議案が 31 件あります。<a href="#">表示する</a></p>
+<div class="notice mock"><b>【試作】画面を確かめるための見本です。名前・会派・数字・市の計画の文章はすべて架空で、実在の記録ではありません。</b></div>
+<header class="site"><div class="brandrow"><a class="brand" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true">
+<circle cx="24" cy="24" r="19" fill="none" stroke="var(--brand)" stroke-width="6"/>
+<path d="M15 31 C15 20, 24 14, 34 14 C34 25, 27 32, 17 32 Z" fill="var(--brand)"/>
+<path d="M17 31 C22 26, 26 22, 31 17" stroke="var(--surface)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span><span class="t1">オープン狭山市政</span><span class="t2">OPEN SAYAMA</span></span></a></div>
+<nav class="main" aria-label="メニュー"><a href="index.html">市のいま</a><a href="themes.html">テーマ</a><a href="members.html">議員</a><a href="bills.html" aria-current=page>議案と賛否</a><a href="seimu.html">お金</a><a href="graph.html">関係図</a><a href="about.html">このサイト</a></nav></header>
+<main><section class="hero"><h1>議案と賛否</h1><p>議会で決めること（条例・予算・契約など）と、その結果です。賛否が分かれた議案は、議員ごとの賛否を見られます。</p></section>
+<div class="stats"><div class="stat"><div class="k">今の任期の議案</div><div class="v">248<small>件</small></div><div class="d">2023年5月〜</div></div><div class="stat"><div class="k">賛否が分かれた</div><div class="v">24<small>件</small></div><div class="d"></div></div><div class="stat"><div class="k">全員が賛成</div><div class="v">212<small>件</small></div><div class="d">出席議員の全員</div></div><div class="stat"><div class="k">否決・不採択</div><div class="v">12<small>件</small></div><div class="d">請願を含む</div></div></div>
+<div class="filters"><span class="fg"><label for="f-kai">定例会</label><select id="f-kai"><option>2026年9月</option><option>2026年6月</option></select></span></div>
+<div class="tbl-wrap"><table class="stack"><tr class="head"><th>議案</th><th>結果</th><th>賛否</th></tr><tr><td data-label="議案"><a href="bill.html">議案第52号 職員の分限に関する手続及び効果に関する条例の一部改正</a><br><span class="note">要約：職員を休職・降任などにするときの手続きの決まりを変える</span></td><td data-label="結果">原案可決</td><td data-label="賛否">賛成 16・反対 5・議長 1</td></tr><tr><td data-label="議案"><a href="bill.html">議案第66号 令和7年度一般会計決算の認定</a><br><span class="note">要約：令和7年度に市が使ったお金と入ったお金の結果を認めるかどうか</span></td><td data-label="結果">認定</td><td data-label="賛否">賛成 15・反対 5・退場 1・議長 1</td></tr></table></div>
+<p class="note">ほかに、出席議員の全員が賛成した議案が 31 件あります。</p>
 <p class="src">出典：さやま議会だより No.231・<a href="#">市の議案一覧</a>（2026-12-21 取得）</p></main>
-<footer class="site">
-<p>公人である議員の公的な活動を、狭山市・埼玉県が公開している記録から整理しています。点数や順位は付けていません。</p>
+<footer class="site"><div class="in">
+<p>狭山市の市政と、公人である市議会議員の公的な活動を、狭山市・埼玉県が公開している記録から整理しています。点数や順位は付けていません。今の議員（任期 2023年5月〜2027年4月）の記録で、立候補者の一覧ではありません。</p>
 <p class="links"><a href="about.html">このサイトについて</a><a href="about.html#words">ことばの説明</a><a href="about.html#fix">訂正の方針</a><a href="corrections.html">訂正履歴</a><a href="about.html#contact">問い合わせ（外部フォーム）</a></p>
 <p>毎週月曜の朝に更新します。最終更新：2026年12月21日（月）3:12　次の更新予定：12月28日（月）</p>
-</footer></body></html>
+</div></footer></body></html>
