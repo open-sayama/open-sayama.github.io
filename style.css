@@ -289,3 +289,16 @@ ol.steps li span { font-size: 15px; color: var(--text-2); }
 @media (min-width: 760px) { .mx { max-width: 640px; } .mx-r { grid-template-columns: 120px repeat(6, 1fr); } }
 .role .no { justify-self: start; width: 34px; }
 .panel > svg.chart { max-width: 460px; }
+.hb.rank .hb-row.rk { display: grid; grid-template-columns: 30px minmax(0, 1fr); column-gap: 8px; align-items: end; }
+.hb.rank .rno { grid-row: 1 / span 2; align-self: center; font-weight: 800; font-size: 17px; text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
+.hb.rank .hb-head, .hb.rank .hb-track { grid-column: 2; }
+/* ③④ 提案・請願のカード（2026-12-20） */
+details.card-d { border: 1px solid var(--line, #ddd); border-radius: 10px; padding: 10px 12px; margin: 8px 0; background: #fff; }
+details.card-d > summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; list-style: none; }
+details.card-d > summary b { flex: 1 1 100%; font-size: 16px; line-height: 1.5; }
+details.card-d .kg { font-size: 13px; color: var(--muted, #555); }
+details.card-d .res { font-size: 13px; padding: 0 8px; border-radius: 999px; background: #eef2ee; }
+details.card-d .tag { font-size: 12px; }
+details.card-d .tag.sub { background: #eee; }
+details.card-d p { margin: 8px 0; line-height: 1.7; }
+details.card-d dd a { white-space: nowrap; }
