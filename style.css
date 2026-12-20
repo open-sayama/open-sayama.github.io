@@ -306,3 +306,13 @@ details.card-d dd a { white-space: nowrap; }
 .chart rect.mark { fill: var(--surface-2); stroke: var(--ctl); stroke-dasharray: 3 2; }
 .chart text.mk { font-size: 13px; font-weight: 700; fill: var(--text-2); letter-spacing: 1px; }
 .hb-lab .chair { display: inline-block; margin-left: 6px; font-size: 12px; padding: 0 6px; border-radius: 999px; background: var(--surface-2); border: 1px dashed var(--ctl); color: var(--text-2); white-space: nowrap; }
+/* 22人×仕事の一覧（2026-12-20） */
+.ov { font-size: 14px; }
+.ov-r { display: grid; grid-template-columns: 92px repeat(6, 1fr); gap: 3px; margin: 3px 0; color: var(--text); text-decoration: none; align-items: center; }
+.ov-h .ov-c { font-size: 11px; line-height: 1.25; background: none; padding: 0 0 4px; align-self: end; font-weight: 400; color: var(--text-2); }
+.ov-c { text-align: center; padding: 7px 0; border-radius: 4px; font-weight: 700; background: color-mix(in srgb, var(--s1) var(--p, 0%), var(--surface-2)); }
+.ov-c.dk { color: #fff; }
+.ov-n { line-height: 1.25; text-decoration: underline; text-decoration-color: var(--line, #ccc); }
+.ov-n small { display: block; font-size: 11px; color: var(--text-2); text-decoration: none; }
+.ov-k { font-size: 12px; color: var(--text-2); margin-top: 10px; border-bottom: 1px solid var(--line, #ddd); }
+@media (min-width: 760px) { .ov-r { grid-template-columns: 140px repeat(6, 1fr); } }
