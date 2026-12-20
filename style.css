@@ -302,3 +302,7 @@ details.card-d .tag { font-size: 12px; }
 details.card-d .tag.sub { background: #eee; }
 details.card-d p { margin: 8px 0; line-height: 1.7; }
 details.card-d dd a { white-space: nowrap; }
+/* 議長・副議長だった回（2026-12-20） */
+.chart rect.mark { fill: var(--surface-2); stroke: var(--ctl); stroke-dasharray: 3 2; }
+.chart text.mk { font-size: 13px; font-weight: 700; fill: var(--text-2); letter-spacing: 1px; }
+.hb-lab .chair { display: inline-block; margin-left: 6px; font-size: 12px; padding: 0 6px; border-radius: 999px; background: var(--surface-2); border: 1px dashed var(--ctl); color: var(--text-2); white-space: nowrap; }
