@@ -316,3 +316,28 @@ details.card-d dd a { white-space: nowrap; }
 .ov-n small { display: block; font-size: 11px; color: var(--text-2); text-decoration: none; }
 .ov-k { font-size: 12px; color: var(--text-2); margin-top: 10px; border-bottom: 1px solid var(--line, #ddd); }
 @media (min-width: 760px) { .ov-r { grid-template-columns: 140px repeat(6, 1fr); } }
+
+/* 暮らしの補助金・手当（F27） */
+.warnbox { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px; padding: 12px 14px; margin: 10px 0; font-size: 15px; line-height: 1.7; }
+.scenes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 760px) { .scenes { grid-template-columns: repeat(5, 1fr); } }
+.scene { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 8px; align-items: center; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px; text-decoration: none; color: var(--text); }
+.scene .si { grid-row: 1 / 3; font-size: 28px; line-height: 1; }
+.scene .sn { font-weight: 700; font-size: 15px; line-height: 1.35; }
+.scene .sc { font-size: 14px; color: var(--text-2); }
+.hjs { display: grid; gap: 10px; }
+@media (min-width: 760px) { .hjs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hj { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--surface); }
+.hj.ended { opacity: .72; }
+.hj h3 { margin: 6px 0 8px; font-size: 17px; line-height: 1.45; }
+.hj-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.hj .lv { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; font-size: 14px; }
+.hj .lv::before { content: ""; width: 12px; height: 12px; border-radius: 3px; }
+.hj .lv1::before { background: var(--s1); } .hj .lv2::before { background: var(--s2); } .hj .lv3::before { background: var(--s3); }
+.hj .tag { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--text); }
+.hj .tag.need { background: var(--claim-bg); border-color: var(--claim-line); font-weight: 700; }
+.hj .tag.st-end { background: var(--surface-2); color: var(--text-2); }
+.hj dl { display: grid; grid-template-columns: 4.2em 1fr; gap: 4px 8px; margin: 0; font-size: 15px; line-height: 1.6; }
+.hj dt { color: var(--text-2); font-size: 14px; }
+.hj dd { margin: 0; }
+ul.plain { margin: 0; padding-left: 1.2em; line-height: 1.8; }
