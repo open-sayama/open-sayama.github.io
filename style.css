@@ -219,10 +219,10 @@ a.hb-row { display: block; text-decoration: none; color: inherit; }
 
 /* ===== 全体設計 v2.1：下のタブ・ページの型・図のブロック ===== */
 nav.main a .ic { font-size: 18px; margin-right: 6px; }
-@media (min-width: 760px) { nav.main { grid-template-columns: repeat(5, auto); } }
+@media (min-width: 760px) { nav.main { grid-template-columns: repeat(4, auto); } }
 @media (max-width: 759px) {
   body { padding-bottom: 68px; }
-  nav.main { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+  nav.main { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
     padding: 0 0 env(safe-area-inset-bottom); background: var(--surface); border-top: 1px solid var(--line); overflow: visible; }
   nav.main a { flex-direction: column; min-height: 58px; padding: 4px 0 2px; font-size: 12px; border-radius: 0; line-height: 1.25; }
   nav.main a .ic { font-size: 21px; margin: 0; line-height: 1.2; }
@@ -341,3 +341,19 @@ details.card-d dd a { white-space: nowrap; }
 .hj dt { color: var(--text-2); font-size: 14px; }
 .hj dd { margin: 0; }
 ul.plain { margin: 0; padding-left: 1.2em; line-height: 1.8; }
+
+/* ===== 2.3 入口の組み直し：チェックの切り替え・3つの入口・関心ごとのカード ===== */
+nav.sub { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 6px 0 8px; }
+nav.sub a { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--surface); color: var(--text); text-decoration: none; font-size: 15px; font-weight: 700; padding: 0 4px; text-align: center; }
+nav.sub a[aria-current] { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+.doors { display: grid; gap: 12px; margin: 12px 0 16px; }
+@media (min-width: 760px) { .doors { grid-template-columns: repeat(3, 1fr); } }
+.role.door { padding: 16px; }
+.role.door .rn { font-size: 22px; }
+.kcs { display: grid; gap: 10px; }
+@media (min-width: 760px) { .kcs { grid-template-columns: repeat(2, 1fr); } }
+.panel.kc { margin: 0; }
+.panel.kc h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: baseline; gap: 6px; }
+.panel.kc h3 small { margin-left: auto; font-size: 14px; color: var(--text-2); font-weight: 400; }
+ul.plain li { margin: 4px 0; }
