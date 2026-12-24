@@ -357,3 +357,13 @@ nav.sub a[aria-current] { background: var(--brand); color: var(--brand-ink); bor
 .panel.kc h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: baseline; gap: 6px; }
 .panel.kc h3 small { margin-left: auto; font-size: 14px; color: var(--text-2); font-weight: 400; }
 ul.plain li { margin: 4px 0; }
+
+/* これから：計画のカードと年表（2026-12-24） */
+.stg { display: inline-block; color: #fff; font-size: 14px; font-weight: 700; padding: 1px 10px; border-radius: 999px; }
+ul.tl { margin: 6px 0; padding-left: 18px; }
+ul.tl li { margin: 2px 0; }
+.plan .pm { margin: 6px 0; }
+ol.tline { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--line); }
+ol.tline li { display: grid; grid-template-columns: 4em 1fr; gap: 8px; padding: 6px 0 6px 10px; position: relative; }
+ol.tline li::before { content: ""; position: absolute; left: -8px; top: 13px; width: 11px; height: 11px; border-radius: 50%; background: var(--brand, #2a6fdb); }
+ol.tline .ty { font-weight: 700; }
